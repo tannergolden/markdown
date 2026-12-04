@@ -40,7 +40,7 @@ when it takes away what it no longer draws.
 ## 🔢 Choosing The Number
 
 The standards'
-[Releases & Versioning](https://github.com/tannergolden/standards/blob/Development/docs/distribution/Releases-&-Versioning.md)
+[Releases & Versioning](https://github.com/tannergolden/standards/blob/v1/docs/distribution/Releases-&-Versioning.md)
 sets the SemVer rules every repository follows. For the kit, the question is
 what a page on `v1` already has: its stub, its settings, its lock and its files.
 A change belongs in a new major, never a move of `v1`, when it would break any

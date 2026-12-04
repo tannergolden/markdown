@@ -116,7 +116,7 @@ trophies.
 
 - [How A Run Works](../technical/How-A-Run-Works.md) - what the code you are changing does on a run
 - [Technology Stack & Tooling](../technical/Technology-Stack-&-Tooling.md) - every Makefile target, and what CI runs
-- [Introduction](https://github.com/tannergolden/standards/blob/Development/docs/introduction/README.md) - the principles and environment every repository on the standards shares
+- [Introduction](https://github.com/tannergolden/standards/blob/v1/docs/introduction/README.md) - the principles and environment every repository on the standards shares
 
 ---
 

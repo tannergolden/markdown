@@ -163,7 +163,7 @@ use.
 
 ### 🔗 See also
 
-- [Troubleshooting](https://github.com/tannergolden/standards/blob/Development/docs/operations/Troubleshooting.md) - the shared triage for every repository's failures
+- [Troubleshooting](https://github.com/tannergolden/standards/blob/v1/docs/operations/Troubleshooting.md) - the shared triage for every repository's failures
 - [Settings](../references/Settings.md) - every key the settings can hold
 
 ---

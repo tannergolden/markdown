@@ -343,7 +343,7 @@ logs every workflow here.
 - **A bug or an idea**: open an issue from one of the forms.
 - **A change**: [`CONTRIBUTING.md`](/.github/CONTRIBUTING.md) explains how,
   every change follows the
-  [standards](https://github.com/tannergolden/standards/blob/Development/docs/README.md)
+  [standards](https://github.com/tannergolden/standards/blob/v1/docs/README.md)
   by link, and every contribution follows the
   [code of conduct](/.github/CODE_OF_CONDUCT.md).
 - **Who decides**: [`GOVERNANCE.md`](/.github/GOVERNANCE.md) names the
