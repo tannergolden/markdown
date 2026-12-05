@@ -80,7 +80,7 @@ default filled in, which is the quickest way to see what a run will do.
 | `birthday`     | `true`        | `false` keeps the Birthday set away. On a profile, the person's birthday: `03-14`, or `1990-03-14` for their age. See [Birthday](#-birthday).                                        |
 | `timezone`     | `UTC`         | The zone the page's day changes in, so a holiday starts at its own midnight. An IANA name: `America/New_York`. The old North American aliases (`EST`, `MST`, `HST`, `EST5EDT`, `US/Eastern` and the like) work even where the zone database leaves them out, as on Ubuntu 26.04. |
 | `readme`       | `README.md`   | The README the blocks are written into; `profile/README.md` for an organization.                                                                                                     |
-| `out`          | `assets`      | Where the drawings go, each part in a folder of its own: `banners`, `badges`, `trophies` and `elements`. `profile/assets` for an organization.                                       |
+| `out`          | `assets`      | Where the drawings go, a folder for each part: `banners`, `badges`, `trophies` and `elements`. A run makes this folder and those when missing. `profile/assets` for an organization. |
 | `lock`         | `true`        | Keep `.github/markdown.lock.json`: what was measured, so `check` can draw the page again with no token.                                                                              |
 | `prints`       | none          | Your own prints, each a name and its colours. See [Your own prints](#your-own-prints).                                                                                               |
 

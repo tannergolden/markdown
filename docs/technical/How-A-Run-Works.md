@@ -99,7 +99,8 @@ themes or two days:
   lock remembers; and otherwise the theme. [Themes and Sets](Themes.md) defines
   each kind.
 - **Where it goes.** The README (`readme`, `README.md` by default) and the
-  folder the parts draw into (`out`, `assets` by default).
+  folder the parts draw into (`out`, `assets` by default). The run makes that
+  folder, and the folder of each part it draws, whenever one is missing.
 
 A repository's birthday is the day GitHub created it, read on the run and kept
 in the lock, so a check knows it with no token.

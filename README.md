@@ -136,6 +136,12 @@ them stays yours. On a first run the header goes at the top, the badges under
 it, the trophy case over the footer and the footer at the foot; an element
 goes where you put its markers.
 
+The drawings go in `assets/`, each part in a folder of its own: `banners/`,
+`badges/`, `trophies/` and `elements/`. A run makes `assets/`, and the folder of
+each part it draws, whenever one is missing. A repository needs no folder made
+for the kit, and one that deletes `assets/` gets it back, every drawing in it,
+on the next run. The `out` setting puts the drawings somewhere else.
+
 ### 🎨 One Theme For The Whole Page
 
 One setting colours everything, so the header, the badges, the body and the
