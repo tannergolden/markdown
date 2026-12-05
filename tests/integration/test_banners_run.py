@@ -6,6 +6,7 @@ from __future__ import annotations
 import copy
 import io
 import json
+import shutil
 import tempfile
 import unittest
 from pathlib import Path
@@ -97,6 +98,19 @@ class Run(Folder):
         msg = self.msg.read_text(encoding="utf-8")
         self.assertTrue(msg.startswith("chore(markdown): \U0001FAA7 draw the banners for tannergolden/banners\n\n"))
         self.assertIn("release v1.0.0, 0 stars", msg.replace("\n", " "))
+
+    def test_a_missing_assets_folder_is_made_on_every_run_that_needs_it(self):
+        # A page needs no folder made for the kit: one with no assets/ gets it, with a folder for each part, and
+        # one whose assets/ was deleted gets it back, every drawing in it, on its next run.
+        self.assertFalse((self.root / "assets").exists())
+        code, out = self.first()
+        self.assertEqual(code, 0, out)
+        drawn = sorted(p.name for p in (self.root / "assets" / "banners").iterdir())
+        self.assertEqual(len(drawn), 18)
+        shutil.rmtree(self.root / "assets")
+        code, out = self.first()
+        self.assertEqual(code, 0, out)
+        self.assertEqual(sorted(p.name for p in (self.root / "assets" / "banners").iterdir()), drawn)
 
     def test_a_page_that_sets_nothing_draws_the_section_and_reads_everything_from_github(self):
         self.set("# nothing to set\ntheme: blueprint\n")
