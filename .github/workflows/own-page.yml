@@ -10,6 +10,12 @@
 # release draws, and a broken release shows here first. .github/markdown.yaml
 # chooses the blueprint and keeps the holidays on.
 #
+# ONE DEPARTURE FROM THE STUB: `commit: pr`. Development here is protected by
+# the standards' rulesets, which refuse a direct push ("Changes must be made
+# through a pull request", GH013), so the default `commit: push` failed every
+# night. The drawing now rides one evolving pull request on chore/markdown,
+# as a protected repository's stub should; merge it to publish the page.
+#
 # Once a day, at midnight UTC. Every run measures everything again, so a run
 # GitHub delays or drops loses nothing: the next one catches up. A day on
 # which nothing the page shows has moved writes nothing. One run draws at a
@@ -35,5 +41,7 @@ jobs:
       contents: write        # the images, the README's blocks and the lock
       pull-requests: write   # only used with commit: pr
     uses: tannergolden/markdown/.github/workflows/markdown.yml@v1 # zizmor: ignore[unpinned-uses] - first-party workflow on its moving major, the way every stub calls it.
+    with:
+      commit: pr   # Development is protected: a push is refused, a pull request is not
     secrets:
       MARKDOWN_TOKEN: ${{ secrets.MARKDOWN_TOKEN }}   # the one secret the kit reads

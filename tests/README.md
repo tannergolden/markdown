@@ -33,7 +33,7 @@ stands in for GitHub, so no test touches the network.
 command on every pull request.
 
 The binding standard is the canonical
-[Testing Strategy](https://github.com/tannergolden/standards/blob/Development/docs/distribution/Testing-Strategy.md);
+[Testing Strategy](https://github.com/tannergolden/standards/blob/v1/docs/distribution/Testing-Strategy.md);
 the fill-in standards under `docs/templates/technical/testing/` are seeded for
 your own conventions inside it.
 

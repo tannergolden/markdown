@@ -59,8 +59,8 @@ Dependencies must point inward - the domain never imports from delivery or infra
 
 ## 📏 Quality Bar
 
-- **Naming & style**: kebab-case files, formatter-enforced layout - see [Repository Hygiene](https://github.com/tannergolden/standards/blob/Development/docs/operations/Repository-Hygiene.md). The executable is kebab-case (`markdown-kit.py`); every module that is imported is snake_case (`yaml_reader.py`), the interpreter exception Repository Hygiene makes, because a module name cannot contain a hyphen.
-- **Tests live beside the layer they verify** and follow the canonical [Testing Strategy](https://github.com/tannergolden/standards/blob/Development/docs/distribution/Testing-Strategy.md): the rules in `tests/unit/`, git and files on real temporary repositories in `tests/integration/`, and the command line as a person runs it in `tests/e2e/`.
+- **Naming & style**: kebab-case files, formatter-enforced layout - see [Repository Hygiene](https://github.com/tannergolden/standards/blob/v1/docs/operations/Repository-Hygiene.md). The executable is kebab-case (`markdown-kit.py`); every module that is imported is snake_case (`yaml_reader.py`), the interpreter exception Repository Hygiene makes, because a module name cannot contain a hyphen.
+- **Tests live beside the layer they verify** and follow the canonical [Testing Strategy](https://github.com/tannergolden/standards/blob/v1/docs/distribution/Testing-Strategy.md): the rules in `tests/unit/`, git and files on real temporary repositories in `tests/integration/`, and the command line as a person runs it in `tests/e2e/`.
 - **Comments explain _why_**, decisions get an [ADR](../adrs/README.md).
 
 ### 🔗 See also
@@ -68,7 +68,7 @@ Dependencies must point inward - the domain never imports from delivery or infra
 - [How A Run Works](How-A-Run-Works.md) - one run through these modules, from the stub to the commit
 
 > [!TIP]
-> Every canonical guide is indexed in the [&#x1F4DA; Standards Index](https://github.com/tannergolden/standards/blob/Development/docs/README.md). If you rename or move a file, update every reference to it across the repository to prevent link drift.
+> Every canonical guide is indexed in the [&#x1F4DA; Standards Index](https://github.com/tannergolden/standards/blob/v1/docs/README.md). If you rename or move a file, update every reference to it across the repository to prevent link drift.
 
 ---
 

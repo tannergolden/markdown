@@ -101,7 +101,7 @@ _A plate is not a badge. A holiday's set is not a theme._
 
 ### 🔗 See also
 
-- [Glossary](https://github.com/tannergolden/standards/blob/Development/docs/references/Glossary.md) - the words every repository on the standards shares
+- [Glossary](https://github.com/tannergolden/standards/blob/v1/docs/references/Glossary.md) - the words every repository on the standards shares
 - [Settings](Settings.md) - every key these words name
 - [Themes and Sets](../technical/Themes.md) - every kind of theme and set, and the words people use for each
 
